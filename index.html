@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO y Metadatos Esenciales -->
+    <title>Lic. Alejandra Quiroga | Nutricionista en Lugano, CABA y Online</title>
+    <meta name="description" content="Nutrición personalizada para resultados reales. Planes a medida, seguimiento online y presencial en Lugano, CABA. Mejora tus hábitos con la Lic. Alejandra Quiroga (MN8082/MP3384).">
+    <meta name="author" content="Lic. Alejandra Quiroga">
+    <link rel="canonical" href="https://www.alejandraquiroganutricion.com/"> <!-- Reemplazar con URL final -->
+    <meta name="keywords" content="nutricionista, nutricionista lugano, nutricionista caba, nutricion personalizada, planes de alimentacion, resultados sostenibles, online, Lic. en Nutrición">
+
+    <!-- Open Graph / Facebook Card -->
+    <meta property="og:title" content="Lic. Alejandra Quiroga | Nutrición Personalizada">
+    <meta property="og:description" content="Planes a tu medida para lograr resultados sostenibles. Consultas online y presenciales en Lugano, CABA.">
+    <meta property="og:image" content="https://placehold.co/1200x630/D3E7D8/302620?text=AQ+Nutrición"> <!-- Reemplazar con una imagen representativa -->
+    <meta property="og:url" content="https://www.alejandraquiroganutricion.com/"> <!-- Reemplazar con URL final -->
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lic. Alejandra Quiroga | Nutrición Personalizada">
+    <meta name="twitter:description" content="Planes a tu medida para lograr resultados sostenibles. Consultas online y presenciales en Lugano, CABA.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/D3E7D8/302620?text=AQ+Nutrición"> <!-- Reemplazar con una imagen representativa -->
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+
+    <!-- Preconnect a Google Fonts para mejorar rendimiento -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Datos Estructurados (JSON-LD) para SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lic. Alejandra Quiroga",
+      "jobTitle": "Nutricionista",
+      "alumniOf": "Universidad de Buenos Aires",
+      "knowsAbout": ["Nutrición Clínica", "Planes de Alimentación Personalizados", "Salud Digestiva", "Nutrición Deportiva"],
+      "image": "https://placehold.co/500x500/EDEEE4/302620?text=AQ",
+      "url": "https://www.alejandraquiroganutricion.com/",
+      "telephone": "+54-911-5010-0746",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Consultorio en Villa Lugano",
+        "addressLocality": "CABA",
+        "postalCode": "C1439",
+        "addressCountry": "AR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/alejandraquiroganutricion"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Matrícula Nacional",
+          "identifier": "MN8082"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Matrícula Provincial",
+          "identifier": "MP3384"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Insertar Google Analytics / Meta Pixel aquí -->
+
+    <style>
+      /* --- CSS RESET Y CONFIGURACIÓN GLOBAL --- */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        /* Paleta de colores */
+        --mint: #D3E7D8;
+        --cream: #EDEEE4;
+        --tan: #A19981;
+        --taupe: #595544;
+        --deep: #302620;
+        --black: #000000;
+        --forest: #01270B;
+        --shadow-color: rgba(48, 38, 32, 0.1);
+
+        /* Tipografía */
+        --font-serif: 'Playfair Display', serif;
+        --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+        /* Transiciones y animaciones */
+        --transition-fast: 0.2s ease-in-out;
+        --transition-smooth: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-size: 16px;
+      }
+
+      body {
+        background-color: var(--cream);
+        color: var(--taupe);
+        font-family: var(--font-sans);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+      }
+
+      /* --- PRELOADER --- */
+      .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: var(--cream);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition: opacity 0.8s ease, visibility 0.8s ease;
+      }
+
+      .preloader.hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .preloader-content {
+        text-align: center;
+      }
+
+      .preloader-name {
+        font-family: var(--font-serif);
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+        color: var(--deep);
+        margin-bottom: 24px;
+        opacity: 0;
+        animation: fadeIn-up-preloader 0.8s 0.2s ease-out forwards;
+      }
+
+      .loading-bar {
+        width: 220px;
+        height: 4px;
+        background-color: var(--mint);
+        border-radius: 2px;
+        overflow: hidden;
+        opacity: 0;
+        animation: fadeIn-up-preloader 0.8s 0.4s ease-out forwards;
+      }
+
+      .loading-bar-inner {
+        width: 100%;
+        height: 100%;
+        background-color: var(--forest);
+        transform: scaleX(0);
+        transform-origin: left;
+        animation: load 1.5s 0.8s ease-out forwards;
+      }
+
+      @keyframes fadeIn-up-preloader {
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes load {
+        to {
+          transform: scaleX(1);
+        }
+      }
+
+      /* --- UTILIDADES Y ESTILOS GENERALES --- */
+      .container {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      
+      section {
+        padding: 80px 0;
+      }
+
+      @media (max-width: 768px) {
+        section {
+          padding: 60px 0;
+        }
+      }
+
+      h1, h2, h3 {
+        font-family: var(--font-serif);
+        color: var(--deep);
+        line-height: 1.2;
+        font-weight: 500;
+      }
+
+      h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); }
+      h2 { font-size: clamp(2rem, 4vw, 2.75rem); }
+      h3 { font-size: 1.5rem; }
+
+      p { margin-bottom: 1rem; }
+
+      a {
+        color: var(--forest);
+        text-decoration: none;
+        transition: color var(--transition-fast);
+      }
+      a:hover {
+        color: var(--tan);
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      
+      /* --- BOTONES Y ELEMENTOS DE UI --- */
+      .btn {
+        display: inline-block;
+        padding: 12px 28px;
+        border-radius: 50px;
+        font-weight: 500;
+        text-align: center;
+        cursor: pointer;
+        transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+        border: none;
+      }
+
+      .btn-primary {
+        background-color: var(--forest);
+        color: var(--cream);
+      }
+      .btn-primary:hover {
+        color: var(--cream);
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 8px 20px rgba(1, 39, 11, 0.2);
+      }
+
+      .btn-secondary {
+        background-color: transparent;
+        color: var(--deep);
+        border: 1px solid var(--mint);
+      }
+      .btn-secondary:hover {
+        background-color: var(--mint);
+        color: var(--deep);
+        transform: translateY(-2px);
+      }
+
+      .credential-badge {
+        display: inline-block;
+        background-color: var(--mint);
+        color: var(--deep);
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+
+      /* --- ANIMACIONES DE ENTRADA (IntersectionObserver) --- */
+      .animate-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity var(--transition-smooth), transform var(--transition-smooth);
+      }
+
+      .animate-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* --- HEADER --- */
+      .site-header {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        padding: 16px 0;
+        background-color: rgba(237, 238, 228, 0.8);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        transition: box-shadow var(--transition-fast), padding var(--transition-fast);
+      }
+
+      .site-header.scrolled {
+        box-shadow: 0 2px 15px var(--shadow-color);
+        padding: 12px 0;
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: var(--font-serif);
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: var(--deep);
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        list-style: none;
+      }
+
+      .nav-menu a {
+        color: var(--taupe);
+        font-weight: 500;
+        font-size: 0.95rem;
+        position: relative;
+      }
+      
+      .nav-menu a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 1px;
+        bottom: -4px;
+        left: 0;
+        background-color: var(--tan);
+        transition: width var(--transition-fast);
+      }
+      
+      .nav-menu a:hover::after {
+        width: 100%;
+      }
+
+      .mobile-menu-toggle {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+        z-index: 1001;
+      }
+      
+      /* Ocultar/mostrar botones de reserva según el dispositivo */
+      .nav-cta-desktop {
+        display: inline-block;
+      }
+      .nav-cta-mobile {
+        display: none;
+      }
+      
+      /* --- HERO SECTION --- */
+      .hero {
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+        position: relative;
+        padding-top: 100px; /* Header offset */
+        padding-bottom: 100px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 48px;
+        position: relative;
+        z-index: 2;
+        text-align: center;
+      }
+
+      .hero-content {
+        animation: fadeIn-up 0.8s ease-out forwards;
+      }
+
+      .hero-content .credential-badge { margin-bottom: 16px; }
+      .hero-content h1 { margin-bottom: 24px; }
+      .hero-content .subtitle { font-size: 1.1rem; color: var(--taupe); margin-bottom: 32px; }
+      .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+      .hero-trustline { font-size: 0.9rem; color: var(--tan); margin-top: 24px; }
+      
+      @keyframes fadeIn-up {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      /* --- SOBRE MÍ --- */
+      #sobre-mi {
+        background: linear-gradient(170deg, var(--cream) 70%, var(--mint) 100%);
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .about-image {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: 0 15px 40px var(--shadow-color);
+      }
+
+      .about-content h2 { margin-bottom: 24px; }
+      .about-credentials {
+        list-style: none;
+        margin-top: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .about-credentials li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 500;
+      }
+      .about-credentials .icon {
+        width: 24px;
+        height: 24px;
+        color: var(--forest);
+      }
+
+      /* --- SERVICIOS --- */
+      .services-intro {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 60px;
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 32px;
+      }
+      .service-card {
+        background-color: #fff;
+        padding: 32px;
+        border-radius: 20px;
+        box-shadow: 0 5px 25px var(--shadow-color);
+        transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+        position: relative;
+        overflow: hidden;
+      }
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 35px rgba(48, 38, 32, 0.15);
+      }
+      .service-card .icon {
+        width: 48px;
+        height: 48px;
+        color: var(--forest);
+        margin-bottom: 20px;
+      }
+      .service-card h3 {
+        margin-bottom: 12px;
+      }
+      .service-card .btn {
+        margin-top: 24px;
+      }
+      
+      /* --- PROCESO --- */
+      #proceso {
+        background-color: var(--mint);
+      }
+      .process-intro {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 60px;
+      }
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        position: relative;
+      }
+      .process-steps::before { /* Línea de conexión */
+        content: '';
+        position: absolute;
+        top: 40px;
+        left: 12.5%;
+        width: 75%;
+        height: 2px;
+        background: repeating-linear-gradient(90deg, var(--tan), var(--tan) 6px, transparent 6px, transparent 12px);
+        z-index: 0;
+      }
+      .process-step {
+        text-align: center;
+        position: relative;
+        z-index: 1;
+      }
+      .step-number {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background-color: var(--cream);
+        border: 3px solid var(--tan);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 20px;
+        font-family: var(--font-serif);
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--deep);
+      }
+      .process-step h3 { font-size: 1.25rem; }
+
+      /* --- TESTIMONIOS --- */
+      .testimonials-wrapper {
+        position: relative;
+        overflow: hidden;
+      }
+      .testimonial-carousel {
+        display: flex;
+        transition: transform var(--transition-smooth);
+      }
+      .testimonial-slide {
+        flex: 0 0 100%;
+        padding: 40px;
+        background-color: #fff;
+        border-radius: 20px;
+        box-shadow: 0 5px 25px var(--shadow-color);
+        text-align: center;
+      }
+      .testimonial-slide blockquote {
+        font-family: var(--font-serif);
+        font-size: 1.5rem;
+        line-height: 1.4;
+        color: var(--deep);
+        margin-bottom: 24px;
+        border: none;
+      }
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+      }
+      .author-avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .author-name { font-weight: 700; }
+      .author-location { color: var(--tan); }
+      .carousel-controls {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 32px;
+      }
+      .carousel-btn {
+        background: none;
+        border: 1px solid var(--mint);
+        border-radius: 50%;
+        width: 44px;
+        height: 44px;
+        cursor: pointer;
+        transition: background-color var(--transition-fast);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .carousel-btn:hover { background-color: var(--mint); }
+      .carousel-btn svg { width: 20px; height: 20px; color: var(--deep); }
+      
+      /* --- FAQ --- */
+      .faq-grid {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 60px;
+      }
+      .faq-item {
+        border-bottom: 1px solid var(--mint);
+      }
+      .faq-question {
+        width: 100%;
+        padding: 24px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: none;
+        border: none;
+        cursor: pointer;
+        text-align: left;
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: var(--deep);
+      }
+      .faq-question:hover {
+        color: var(--forest);
+      }
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s cubic-bezier(0, 1, 0, 1), padding 0.5s ease;
+        padding: 0;
+      }
+      .faq-item.open .faq-answer {
+        max-height: 300px; /* Suficiente para la mayoría de respuestas */
+        transition: max-height 1s cubic-bezier(1, 0, 1, 0), padding 0.5s ease;
+        padding-bottom: 24px;
+      }
+      .faq-icon {
+        transition: transform var(--transition-fast);
+      }
+      .faq-item.open .faq-icon {
+        transform: rotate(45deg);
+      }
+
+      /* --- CONTACTO --- */
+      #contacto {
+        background: linear-gradient(10deg, var(--cream) 70%, var(--mint) 100%);
+      }
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        max-width: 600px; /* Center the content */
+        margin: 0 auto;
+      }
+      .contact-info {
+        text-align: center;
+      }
+      .contact-actions {
+        margin: 32px 0 16px;
+      }
+
+      /* --- FOOTER --- */
+      .site-footer {
+        background-color: var(--deep);
+        color: var(--cream);
+        padding: 60px 0;
+        font-size: 0.9rem;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+      }
+      .footer-grid h4 {
+        font-family: var(--font-serif);
+        color: var(--cream);
+        margin-bottom: 16px;
+        font-size: 1.2rem;
+      }
+      .footer-grid ul { list-style: none; }
+      .footer-grid li { margin-bottom: 8px; }
+      .footer-grid a {
+        color: var(--cream);
+        opacity: 0.8;
+      }
+      .footer-grid a:hover {
+        opacity: 1;
+        color: var(--mint);
+      }
+      .social-links {
+        display: flex;
+        gap: 16px;
+      }
+      .social-links a {
+        opacity: 1;
+      }
+      .social-links svg {
+        width: 24px;
+        height: 24px;
+      }
+      .footer-bottom {
+        text-align: center;
+        margin-top: 60px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(237, 238, 228, 0.2);
+        opacity: 0.7;
+      }
+      
+      /* --- BOTONES SOCIALES FLOTANTES --- */
+      .floating-socials {
+        position: fixed;
+        top: 50%;
+        right: 20px;
+        transform: translateY(-50%);
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .floating-socials a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: var(--forest);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        transition: transform var(--transition-fast), background-color var(--transition-fast);
+      }
+      
+      .floating-socials a svg {
+        width: 28px;
+        height: 28px;
+        fill: var(--cream);
+      }
+
+      .floating-socials a:hover {
+        transform: scale(1.1);
+        background-color: #024a15; /* A slightly lighter green */
+      }
+
+      /* --- RESPONSIVE DESIGN --- */
+      @media (max-width: 1024px) {
+        .about-grid { grid-template-columns: 1fr; }
+        .about-image { max-width: 400px; margin: 0 auto 32px; }
+        .faq-grid { grid-template-columns: 1fr; }
+        .faq-intro { text-align: center; }
+      }
+      
+      @media (max-width: 768px) {
+        .nav-menu {
+          position: fixed;
+          top: 0;
+          right: 0;
+          width: 70%;
+          height: 100vh;
+          background-color: var(--cream);
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          transform: translateX(100%);
+          transition: transform 0.3s ease-in-out;
+          box-shadow: -5px 0 15px var(--shadow-color);
+        }
+        .nav-menu.active {
+          transform: translateX(0);
+        }
+        .nav-menu .btn { display: block; margin-top: 20px; }
+        .mobile-menu-toggle {
+          display: block;
+        }
+
+        .nav-cta-desktop {
+          display: none;
+        }
+        .nav-cta-mobile {
+          display: list-item;
+        }
+
+        .process-steps {
+          grid-template-columns: 1fr 1fr;
+        }
+        .process-steps::before { display: none; }
+        .floating-socials {
+            display: none;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .process-steps { grid-template-columns: 1fr; }
+        .testimonial-slide { padding: 24px; }
+        .testimonial-slide blockquote { font-size: 1.2rem; }
+      }
+
+      /* --- PREFERS REDUCED MOTION --- */
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+</head>
+<body>
+    
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-name">Alejandra Quiroga</div>
+            <div class="loading-bar">
+                <div class="loading-bar-inner"></div>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">Alejandra Quiroga</a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li class="nav-cta-mobile"><a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Reservar consulta</a></li>
+                </ul>
+            </nav>
+
+            <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta-desktop">Reservar consulta</a>
+            
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Abrir menú">
+                <!-- Icono de menú (hamburguesa) -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6H20M4 12H20M4 18H20" stroke="var(--deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ======================= HERO ======================= -->
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <span class="credential-badge">Lic. en Nutrición MN8082/MP3384</span>
+                        <h1>Nutrición personalizada para resultados reales.</h1>
+                        <p class="subtitle">Planes a tu medida · Online y en Lugano (CABA) · Lic. Alejandra Quiroga</p>
+                        <div class="hero-actions">
+                            <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Reservar consulta</a>
+                            <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+                        </div>
+                        <p class="hero-trustline">Consultorio: Lugano, CABA • Atención Online para todo el país</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= SOBRE MÍ ======================= -->
+        <section id="sobre-mi">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="animate-on-scroll">
+                        <!-- Reemplazar por assets reales -->
+                        <img src="https://placehold.co/400x500/A19981/EDEEE4?text=Alejandra+Quiroga" 
+                             alt="Alejandra Quiroga en su consultorio" class="about-image" loading="lazy">
+                    </div>
+                    <div class="about-content animate-on-scroll">
+                        <h2>Un enfoque práctico y empático para tu bienestar</h2>
+                        <p>Soy nutricionista apasionada por ayudar a las personas a construir una relación saludable y sostenible con la comida. Mi método se basa en la evidencia científica, pero mi enfoque está en tu vida real: tus gustos, tus tiempos y tus objetivos.</p>
+                        <p>Trabajo adaptando planes nutricionales para que sean prácticos y realistas, sin dietas extremas ni alimentos prohibidos. Juntos, crearemos hábitos que te acompañen para siempre, mejorando tu energía y bienestar general. Ofrezco consultas presenciales en mi consultorio de Lugano (CABA) y seguimiento online para tu comodidad.</p>
+                        <ul class="about-credentials">
+                            <li>
+                                <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 o 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Planes 100% a medida</span>
+                            </li>
+                            <li>
+                                <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                <span>Enfoque práctico y sostenible</span>
+                            </li>
+                            <li>
+                                <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Seguimiento continuo y cercano</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= SERVICIOS ======================= -->
+        <section id="servicios">
+            <div class="container">
+                <div class="services-intro animate-on-scroll">
+                    <h2>Servicios diseñados para ti</h2>
+                    <p>Cada plan es un punto de partida. Lo adaptaremos juntos para que se alinee perfectamente con tu estilo de vida y objetivos de salud.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card animate-on-scroll">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                        <h3>Consulta Inicial</h3>
+                        <p>Evaluación integral para conocer tu estado de salud, hábitos y objetivos.</p>
+                        <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Solicitar información</a>
+                    </div>
+                    <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547a2 2 0 00-.547 1.806l.477 2.387a6 6 0 00.517 3.86l.158.318a6 6 0 00.517 3.86l2.387.477a2 2 0 001.806-.547a2 2 0 00.547-1.806l-.477-2.387a6 6 0 00-.517-3.86l-.158-.318a6 6 0 00-.517-3.86l-2.387-.477zM11.428 5.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L.05 5.21a2 2 0 00-1.806.547a2 2 0 00-.547 1.806l.477 2.387a6 6 0 00.517 3.86l.158.318a6 6 0 00.517 3.86l2.387.477a2 2 0 001.806-.547a2 2 0 00.547-1.806l-.477-2.387a6 6 0 00-.517-3.86l-.158-.318a6 6 0 00-.517-3.86l-2.387-.477z"></path></svg>
+                        <h3>Plan Personalizado</h3>
+                        <p>Menús prácticos y sostenibles diseñados exclusivamente para tu ritmo de vida.</p>
+                        <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Solicitar información</a>
+                    </div>
+                    <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        <h3>Seguimiento Online</h3>
+                        <p>Check-ins periódicos, ajuste de metas y soporte continuo vía videollamada.</p>
+                        <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Solicitar información</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= PROCESO ======================= -->
+        <section id="proceso">
+            <div class="container">
+                <div class="process-intro animate-on-scroll">
+                    <h2>Un camino claro hacia tus metas</h2>
+                    <p>Mi proceso está diseñado para ser simple, efectivo y totalmente adaptado a ti. Así es como trabajaremos juntos.</p>
+                </div>
+                <div class="process-steps">
+                    <div class="process-step animate-on-scroll">
+                        <div class="step-number">1</div>
+                        <h3>Evaluación</h3>
+                        <p>Nos conocemos, analizamos tu caso y definimos objetivos claros y alcanzables.</p>
+                    </div>
+                    <div class="process-step animate-on-scroll" style="transition-delay: 0.1s;">
+                        <div class="step-number">2</div>
+                        <h3>Plan de Acción</h3>
+                        <p>Diseño un plan de alimentación personalizado que se integra con tu rutina diaria.</p>
+                    </div>
+                    <div class="process-step animate-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="step-number">3</div>
+                        <h3>Seguimiento</h3>
+                        <p>Te acompaño en cada paso, ajustando el plan y resolviendo dudas para asegurar tu progreso.</p>
+                    </div>
+                    <div class="process-step animate-on-scroll" style="transition-delay: 0.3s;">
+                        <div class="step-number">4</div>
+                        <h3>Resultados</h3>
+                        <p>Alcanzas tus metas de forma sostenible y adquieres herramientas para el futuro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= TESTIMONIOS ======================= -->
+        <section id="testimonios">
+            <div class="container animate-on-scroll">
+                <div class="services-intro">
+                    <h2>Lo que dicen mis pacientes</h2>
+                    <p>La mayor satisfacción es ver el cambio real en la vida de las personas con las que trabajo.</p>
+                </div>
+                <div class="testimonials-wrapper">
+                    <div class="testimonial-carousel" id="testimonial-carousel">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide">
+                            <blockquote>"Con Alejandra recuperé mi energía y aprendí a comer sin perder placer. Su enfoque es súper práctico y realista. ¡Recomendadísima!"</blockquote>
+                            <div class="testimonial-author">
+                                <!-- Reemplazar por assets reales -->
+                                <img src="https://placehold.co/60x60/EDEEE4/302620?text=MP" alt="Avatar de María P." class="author-avatar" loading="lazy">
+                                <div class="author-info">
+                                    <p class="author-name">María P.</p>
+                                    <p class="author-location">CABA</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <blockquote>"El seguimiento online fue clave para mí. Alejandra siempre estuvo disponible para adaptar el plan a mis viajes de trabajo. Logré mis objetivos sin estrés."</blockquote>
+                            <div class="testimonial-author">
+                                <!-- Reemplazar por assets reales -->
+                                <img src="https://placehold.co/60x60/EDEEE4/302620?text=JG" alt="Avatar de Juan G." class="author-avatar" loading="lazy">
+                                <div class="author-info">
+                                    <p class="author-name">Juan G.</p>
+                                    <p class="author-location">Córdoba</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <blockquote>"Pensé que comer sano era aburrido hasta que empecé mi plan con Ale. Descubrí nuevos alimentos y recetas deliciosas. ¡Un antes y un después!"</blockquote>
+                            <div class="testimonial-author">
+                                <!-- Reemplazar por assets reales -->
+                                <img src="https://placehold.co/60x60/EDEEE4/302620?text=LF" alt="Avatar de Laura F." class="author-avatar" loading="lazy">
+                                <div class="author-info">
+                                    <p class="author-name">Laura F.</p>
+                                    <p class="author-location">Lugano, CABA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn" id="prev-btn" aria-label="Testimonio anterior">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                        </button>
+                        <button class="carousel-btn" id="next-btn" aria-label="Siguiente testimonio">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= FAQ ======================= -->
+        <section id="faq">
+            <div class="container">
+                <div class="faq-grid">
+                    <div class="faq-intro animate-on-scroll">
+                        <h2>Preguntas Frecuentes</h2>
+                        <p>Aquí encontrarás respuestas a las dudas más comunes. Si tienes otra pregunta, no dudes en contactarme.</p>
+                    </div>
+                    <div class="faq-accordion animate-on-scroll" id="faq-accordion">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Hacés consultas online?</span>
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="var(--deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Sí, por supuesto. Realizo consultas por videollamada con la misma calidad y atención que una presencial. El seguimiento se complementa vía email y WhatsApp para mayor comodidad.</p>
+                            </div>
+                        </div>
+                         <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Aceptás obras sociales o hacés reintegros?</span>
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="var(--deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Actualmente no trabajo con obras sociales de forma directa. Sin embargo, emito factura para que puedas solicitar el reintegro en tu prepaga u obra social, según la cobertura de tu plan.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Cuál es la duración de la consulta inicial?</span>
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="var(--deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>La primera consulta tiene una duración aproximada de 60 minutos. Es un espacio fundamental para conocernos bien, realizar una evaluación completa y establecer los objetivos del plan.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>¿Cuáles son las formas de pago?</span>
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="var(--deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Acepto transferencia bancaria, Mercado Pago y efectivo para las consultas presenciales en el consultorio de Lugano.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= CONTACTO ======================= -->
+        <section id="contacto">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll">
+                        <h2>Empecemos tu cambio hoy</h2>
+                        <p>Para reservar tu consulta o resolver cualquier duda, contáctame directamente a través del siguiente botón. Te responderé a la brevedad para coordinar el primer paso hacia tu bienestar.</p>
+                        <div class="contact-actions">
+                             <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" class="btn btn-primary">(011) 5010-0746</a>
+                        </div>
+                        <p><strong>Consultorio:</strong> Lugano, CABA (dirección exacta se brinda al confirmar turno)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Alejandra Quiroga</h4>
+                    <p>Lic. Alejandra Quiroga<br>MN8082 / MP3384</p>
+                </div>
+                <div>
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer">(011) 5010-0746</a></li>
+                        <li>Lugano, CABA, Argentina</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Navegación</h4>
+                     <ul>
+                        <li><a href="#sobre-mi">Sobre mí</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Seguime</h4>
+                    <ul class="social-links">
+                        <li><a href="https://www.instagram.com/alejandraquiroganutricion" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.012 3.584-.07 4.85c-.148 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.012-3.584.07-4.85c.148-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"></path></svg></a></li>
+                        <!-- Añadir más redes si es necesario -->
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Alejandra Quiroga Nutrición. Todos los derechos reservados.</p>
+                <p><a href="#">Política de Privacidad</a> | <a href="#">Aviso Legal</a></p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Botones flotantes de redes sociales -->
+    <div class="floating-socials">
+        <a href="https://wa.me/5491150100746" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="m22.46 18.38-1.34-0.29a0.42 0.42 0 0 0-0.49 0.15l-0.74 0.9a0.42 0.42 0 0 1-0.54 0.08 10.17 10.17 0 0 1-4.3-3.75 0.42 0.42 0 0 1 0.08-0.54l0.9-0.74a0.42 0.42 0 0 0 0.15-0.49l-0.29-1.34a0.42 0.42 0 0 0-0.42-0.3h-1.38a0.42 0.42 0 0 0-0.42 0.42 6.74 6.74 0 0 0 2.11 5.1 7.08 7.08 0 0 0 5.41 2.39 0.42 0.42 0 0 0 0.42-0.42v-1.38a0.42 0.42 0 0 0-0.3-0.42z" /><path d="M16,2a14,14,0,1,0,14,14A14,14,0,0,0,16,2Zm7.42,20.84a8.43,8.43,0,0,1-5.83,2.73h-0.05a8.45,8.45,0,0,1-7.8-5.34,0.42,0.42,0,0,1,0.13-0.5l0.08-0.05a1,1,0,0,0,.53-0.89,14.61,14.61,0,0,1-.53-3.52,1,1,0,0,0-.72-1l-0.1-0.06a0.42,0.42,0,0,1-.13-0.5,8.45,8.45,0,0,1,11.33-4.13,0.42,0.42,0,0,1,.13.5l-0.05,0.08a1,1,0,0,0-.17.76,1,1,0,0,0,.35.66l0.05,0.05a1,1,0,0,0,.66.35,1,1,0,0,0,.76-0.17l0.08-0.05a0.42,0.42,0,0,1,.5.13A8.45,8.45,0,0,1,23.42,20.84Z" /></svg>
+        </a>
+        <a href="https://www.instagram.com/alejandraquiroganutricion" target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de Instagram">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.012 3.584-.07 4.85c-.148 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.012-3.584.07-4.85c.148-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg>
+        </a>
+    </div>
+    
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // --- LÓGICA DEL PRELOADER ---
+    // Usamos window.onload para asegurarnos que todas las imágenes y assets cargaron
+    window.onload = () => {
+        const preloader = document.getElementById('preloader');
+        if (preloader) {
+            // Le damos tiempo a la animación de la barra para que termine
+            setTimeout(() => {
+                preloader.classList.add('hidden');
+            }, 500); // Un pequeño delay extra para que se vea la barra completa
+        }
+    };
+
+    // --- LÓGICA DEL HEADER STICKY ---
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+
+    // --- LÓGICA DEL MENÚ MÓVIL ---
+    const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    mobileMenuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+    });
+    // Cerrar menú al hacer clic en un enlace
+    navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu.classList.remove('active');
+        });
+    });
+
+    // --- ANIMACIONES CON INTERSECTION OBSERVER ---
+    const animatedElements = document.querySelectorAll('.animate-on-scroll');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target); // Opcional: para que la animación ocurra solo una vez
+            }
+        });
+    }, {
+        threshold: 0.1 // Se activa cuando el 10% del elemento es visible
+    });
+    animatedElements.forEach(el => observer.observe(el));
+
+    // --- LÓGICA DEL CARRUSEL DE TESTIMONIOS ---
+    const carousel = document.getElementById('testimonial-carousel');
+    if (carousel) {
+        const slides = carousel.querySelectorAll('.testimonial-slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        let currentIndex = 0;
+        let autoplayInterval;
+
+        function showSlide(index) {
+            if (index >= slides.length) {
+                currentIndex = 0;
+            } else if (index < 0) {
+                currentIndex = slides.length - 1;
+            } else {
+                currentIndex = index;
+            }
+            const offset = -currentIndex * 100;
+            carousel.style.transform = `translateX(${offset}%)`;
+        }
+
+        function startAutoplay() {
+            // Pausar si el usuario prefiere movimiento reducido
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                return;
+            }
+            autoplayInterval = setInterval(() => {
+                showSlide(currentIndex + 1);
+            }, 5000); // Cambia cada 5 segundos
+        }
+
+        function stopAutoplay() {
+            clearInterval(autoplayInterval);
+        }
+        
+        nextBtn.addEventListener('click', () => {
+            showSlide(currentIndex + 1);
+            stopAutoplay();
+        });
+        prevBtn.addEventListener('click', () => {
+            showSlide(currentIndex - 1);
+            stopAutoplay();
+        });
+        carousel.parentElement.addEventListener('mouseenter', stopAutoplay);
+        carousel.parentElement.addEventListener('mouseleave', startAutoplay);
+        startAutoplay();
+    }
+
+
+    // --- LÓGICA DEL ACORDEÓN FAQ ---
+    const faqAccordion = document.getElementById('faq-accordion');
+    if(faqAccordion) {
+        faqAccordion.addEventListener('click', (e) => {
+            const questionButton = e.target.closest('.faq-question');
+            if (!questionButton) return;
+
+            const faqItem = questionButton.parentElement;
+            const wasOpen = faqItem.classList.contains('open');
+
+            // Cierra todos los items
+            faqAccordion.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('open');
+            });
+            
+            // Si el que se clickeó no estaba abierto, lo abre
+            if (!wasOpen) {
+                faqItem.classList.add('open');
+            }
+        });
+    }
+
+    // --- ACTUALIZAR AÑO EN FOOTER ---
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+});
+</script>
+
+</body>
+</html>
+
+
